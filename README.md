@@ -20,6 +20,8 @@ I wanted to use the available sales data to answer a few business questions:
 
 The dataset is the **Global Superstore Sales Dataset**, obtained from Kaggle.
 
+[View the dataset on Kaggle](https://www.kaggle.com/datasets/akelvarghese/global-superstore-sales-dataset)
+
 It contains 2,000 records covering the period from January to December 2024.
 
 The dataset includes the following columns:
@@ -115,7 +117,7 @@ Some of the main results from the analysis were:
 | Total Cost | 15.49M |
 | Total Units Sold | 19,404 |
 | Profit Margin | 25.22% |
-| Total Transactions | 1,921 |
+| Total Records | 1,921 |
 
 ## Some Findings
 
